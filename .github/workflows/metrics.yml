@@ -35,6 +35,7 @@ jobs:
           filename: github-metrics-languages.svg
           base: ""
           config_timezone: Asia/Tokyo
+          repositories_affiliations: owner, collaborator, organization_member
           plugin_languages: yes
 
       - name: Isometric calendar metrics
