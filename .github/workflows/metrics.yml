@@ -36,7 +36,10 @@ jobs:
           base: ""
           config_timezone: Asia/Tokyo
           repositories_affiliations: owner, collaborator, organization_member
+          repositories: 20
+          repositories_batch: 20
           plugin_languages: yes
+          plugin_languages_details: percentage
 
       - name: Isometric calendar metrics
         uses: lowlighter/metrics@v3.34
